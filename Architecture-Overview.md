@@ -1,6 +1,6 @@
 # Architecture Overview
 
-This document describes the high-level architecture and design of CppLab IDE.
+This document describes the high-level architecture and design of CppLab IDE. Now, keep in mind that everything shown here is just the gist of what I did. I do plan on putting a proper diagram here once my exams are over but for now, I just wanted a pretty wiki with some basic diagram, and here it is.
 
 ## System Architecture
 
@@ -8,16 +8,16 @@ CppLab IDE follows a layered architecture with clear separation of concerns:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                     User Interface Layer                     │
+│                     User Interface Layer                    │
 │  (PyQt6 - MainWindow, Dialogs, Widgets)                     │
 ├─────────────────────────────────────────────────────────────┤
-│                    Application Logic Layer                   │
+│                    Application Logic Layer                  │
 │  (Project Management, File Management, Settings)            │
 ├─────────────────────────────────────────────────────────────┤
-│                   Build & Execution Layer                    │
+│                   Build & Execution Layer                   │
 │  (Async BuildWorker, Toolchain Management, Compiler)        │
 ├─────────────────────────────────────────────────────────────┤
-│                    Data Persistence Layer                    │
+│                    Data Persistence Layer                   │
 │  (JSON Config Files, Settings Storage)                      │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -195,7 +195,7 @@ class ProjectConfig:
 
 ### Build Flow
 ```
-User Action (F5/F7)
+User Action (Fn+F5 or F5/F7)
     ↓
 MainWindow.build_current()
     ↓
