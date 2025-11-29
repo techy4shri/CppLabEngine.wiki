@@ -518,8 +518,7 @@ Currently: Indeterminate "Building..." message
 Future: Progress percentage for multi-file projects
 
 ### Build Queue
-Currently: One build at a time  
-Future: Queue multiple build requests
+Builds now run in parallel, subject to a configurable global concurrency limit (Settings → Build → Max concurrent builds). Independent projects/files are built concurrently while builds targeting the same project are serialized to avoid race conditions and artifact conflicts. Each concurrent build gets its own output entry and can be cancelled individually; the queue enforces per-project ordering and global throttling.
 
 ---
 

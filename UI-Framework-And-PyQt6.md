@@ -1,6 +1,7 @@
 # UI Framework and PyQt6
 
-CppLab IDE is built with **PyQt6**, a comprehensive Python binding for the Qt 6 application framework.
+CppLab IDE is built with **PyQt6**, a comprehensive Python binding for the Qt 6 application framework. I used it because I have worked with it before and I know my way around it a bit, and it's really nice. Apart from the pretty decision matrix below, the ease of the tool is its greatest advantage and what more would I want as a dev?
+Now, the irony of this is, that Qt is written in C++ and my initial idea was to develop this project in C++, which can be witnessed in the multiple repos I made earlier and then made private (:sweatdrop:). So, yeah. Bundling and developing with Qt in C++ is a bit of a headache if you ask me. Is it a skill issue? Most probably. Does that mean the project will forever be in python? Unlikely. But, for now, we have Python to thank for this project to have come together so nicely.
 
 ## Why PyQt6?
 

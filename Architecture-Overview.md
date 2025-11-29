@@ -1,6 +1,7 @@
 # Architecture Overview
 
 This document describes the high-level architecture and design of CppLab IDE.
+Now, this is mostly for documenting purposes but if you want to understand what was I thinking, making an IDE for C/C++ in Python, well, this is a good place to start.
 
 ## System Architecture
 
@@ -325,17 +326,17 @@ settings: AppSettings  # Loaded from ~/.cpplab/settings.json
 
 Future enhancements can be added at these points:
 
-1. **New Project Types**: Add to `ProjectConfig.project_type`
-2. **Additional Toolchains**: Extend `toolchains.py`
-3. **Language Support**: Add syntax highlighters
-4. **Build Profiles**: Add Debug/Release modes
-5. **Plugin System**: Load external Python modules
+1. [] **New Project Types**: Add to `ProjectConfig.project_type`
+2. [] **Additional Toolchains**: Extend `toolchains.py`
+3. [x] **Language Support**: Add syntax highlighters 
+4. [] **Build Profiles**: Add Debug/Release modes
+5. [] **Plugin System**: Load external Python modules
 
 ## Performance Considerations
 
 ### Fast Startup
 - Lazy widget initialization
-- Toolchain discovery cached
+- [x] Toolchain discovery cached
 - UI loaded from .ui files (fast)
 
 ### Responsive Builds
